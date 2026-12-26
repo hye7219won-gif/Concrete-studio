@@ -4,5 +4,5 @@
 
 - 사이트: https://hye7219won-gif.github.io/Concrete-studio/
 - `index.html` — 단일 페이지 (스타일·스크립트 포함)
-- `videos/` — 히어로 인트로 1편 + AI 숏츠 드라마 원본 MP4 12편 (720×1280, 소리 포함)
+- `videos/` — 히어로 인트로 1편 + AI 숏츠 드라마 원본 MP4 13편 (720×1280, 소리 포함)
 - `build-*.jpg`, `step-*.jpg` — 무드보드·공정 스틸 이미지
